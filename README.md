@@ -1,0 +1,2 @@
+# ornekcal-sma
+örnek çalışma
